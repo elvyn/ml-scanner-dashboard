@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ML Agent Scanner — Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <h1>ML Agent Scanner</h1>
+            <span class="version" id="version"></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#/" class="nav-link active" data-view="dashboard">
+                <span class="icon">&#9632;</span> Dashboard
+            </a></li>
+            <li><a href="#/scans" class="nav-link" data-view="scans">
+                <span class="icon">&#9654;</span> Scans
+            </a></li>
+            <li><a href="#/secrets" class="nav-link" data-view="secrets">
+                <span class="icon">&#9888;</span> Secrets
+            </a></li>
+            <li><a href="#/agents" class="nav-link" data-view="agents">
+                <span class="icon">&#9881;</span> Agents
+            </a></li>
+            <li><a href="#/history" class="nav-link" data-view="history">
+                <span class="icon">&#9776;</span> History
+            </a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="status" id="status"></div>
+        </div>
+    </nav>
+    <main class="content" id="content">
+        <div class="loading">Loading...</div>
+    </main>
+
+    <script src="/js/api.js"></script>
+    <script src="/js/views/dashboard.js"></script>
+    <script src="/js/views/scans.js"></script>
+    <script src="/js/views/secrets.js"></script>
+    <script src="/js/views/agents.js"></script>
+    <script src="/js/views/history.js"></script>
+    <script src="/js/app.js"></script>
+</body>
+</html>
